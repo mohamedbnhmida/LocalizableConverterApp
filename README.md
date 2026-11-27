@@ -1,75 +1,33 @@
+<p align="center"><img src="docs/banner.png" alt="Localizable Converter" width="100%"></p>
 
-# 🛠 SwiftUI Localization Tool for macOS
+# Localizable Converter
 
-A powerful macOS tool built with SwiftUI that enables developers to search across compiled localized strings in the Pods folder of their project. This tool also converts the compiled `.strings` files back into human-readable, localizable files—complete with emojis for better readability and fun!
+macOS utility for iOS developers. It searches the compiled localized strings shipped inside the `Pods` folder of a
+project and converts compiled (binary plist) `.strings` files back into readable, editable `.strings` files.
 
----
+## Features
 
-## 🚀 Features
+- **Search**: pick a `Pods` folder, or any folder with compiled `.strings` files, and search every key and value across all languages.
+- **Convert**: decode compiled `.strings` files into the standard readable format, ready to diff or edit.
+- Native SwiftUI interface.
 
-- **Search Functionality:** Quickly search through compiled localized strings across the `Pods` folder.  
-- **Conversion to Human-Readable Format:** Decode compiled `.strings` files into readable `.strings` format.    
----
+## Requirements
 
-## 🛠 Requirements
+- macOS 12 Monterey or later
+- Xcode 13 or later, Swift 5.5 or later
 
-- **macOS:** 12.0 (Monterey) or later  
-- **Xcode:** 13.0 or later  
-- **Swift:** 5.5 or later  
+## Build
 
----
+```sh
+git clone https://github.com/mohamedbnhmida/LocalizableConverterApp.git
+cd LocalizableConverterApp
+open LocalizableConverter.xcodeproj
+```
 
-## 💻 Installation
+Build and run the `LocalizableConverter` scheme.
 
-1. Clone this repository:  
-   ```bash
-   git clone https://github.com/mohamedbnhmida/LocalizableConverterApp.git
-   cd localization-tool
-   ```
+## Usage
 
-2. Open the project in Xcode:  
-   ```bash
-   open LocalizationTool.xcodeproj
-   ```
-
-3. Build and run the project on your macOS system.
-
----
-
-## 🔍 How to Use
-
-### **1. Search Localized Strings**  
-- Select the `Pods` folder or any directory containing compiled `.strings` files.  
-- Use the search bar to find specific strings or keys.
-
-### **2. Convert Strings Files**  
-- Click on the "Convert" button to decode the compiled `.strings` files into human-readable format.   
- 
---- 
-
-## 🧑‍💻 Contributing
-
-Contributions are welcome! To contribute:  
-
-1. Fork the repository.  
-2. Create a new branch (`feature/new-feature`).  
-3. Commit your changes (`git commit -m 'Add a new feature'`).  
-4. Push to the branch (`git push origin feature/new-feature`).  
-5. Create a Pull Request.  
-
----
-
-## 🛡 License
-
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
-
----
-
-## 🌟 Acknowledgements
-
-- Inspired by the need to simplify localization workflows.  
-- Developed with ❤️ using SwiftUI.  
-
----
-
-Feel free to contact me at `mohamed.benhmida@isimg.tn` if you have any questions or suggestions!
+1. Choose the `Pods` folder (or another folder with compiled `.strings` files).
+2. Type a key or a piece of text in the search field to see matches per language.
+3. Use **Convert** to write readable `.strings` files.
